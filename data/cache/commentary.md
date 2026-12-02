@@ -1,8 +1,11 @@
-**Regime: Strong dollar on yield reward, but carry crowding and risk-premium dynamics threaten unwind.**
+**Regime: Strong dollar on valuation stretch; carry (USD, GBP, AUD) crowded into quiet vol; mean-reversion setups (JPY, CAD, NZD) cheap but narrow-based.**
 
-- **GBP short**: Stretched valuation (+1.49), fat real carry (avg +1.1%), but carry-to-vol at 97th percentile—fragile to vol spike. Growth pillar robust (+1.19) but insufficient to offset crowding risk.
-- **AUD short**: Stretched valuation (+1.41), high carry crowding (90th percentile), policy hawkish tailwind fading into stagflation drag (growth -0.48, feasibility -1.13). Yield regime punished (mult -0.33); real-yield support weak.
-- **CAD long**: Cheap valuation (-1.24), fundamentals improving (+0.34), external pillar strong (+1.65). Mean-reversion setup on a narrow base; treat as valuation-driven rebound.
-- **JPY long**: Cheap (-0.63), improving fundamentals (+0.26), valuation below norm. Risk-premium regime dominates (yield mult -0.79) so real-rate support muted; USD strength is cross-confound.
+• **GBP short / reduce longs.** Real out-yield +1.1%, but carry crowded at 93rd percentile on stretched valuation (+1.5 tension). Fragile base—vol spike unwinds fast. Pillars near neutral; yield-FX decoupled here.
 
-**Carry pair**: USD/AUD short—unwind fragile on quiet vol; AUD policy tailwind fading into soft growth.
+• **AUD risk-off candidate.** Stretched (+1.4), carry crowded (90th pctile), growth deteriorating (−0.48). Policy hawkish tailwind fading into stagflation drag; yield-FX decoupled (−0.17 corr). Valuation doing all the work.
+
+• **JPY / CAD long candidates.** Both cheap (−0.6, −1.2 valuation) with improving fundamentals (+0.26, +0.34). JPY mean-reversion play in risk-premium regime (yield stress, weak corr). CAD narrower (valuation only), but structural USD softness favors longs into dollar overstretch.
+
+• **GBP/AUD carry unwind the standout short.** Both fat real yields on fragile valuation; carry crowded top 10; vol compression invites reversal.
+
+No prior snapshot provided; directional posture firms on crowding extremes.
