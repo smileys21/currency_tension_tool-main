@@ -1,11 +1,9 @@
-**Regime: Strong dollar on valuation stretch; carry (USD, GBP, AUD) crowded into quiet vol; mean-reversion setups (JPY, CAD, NZD) cheap but narrow-based.**
+**Regime: Risk-premium mode; carry crowded, vol suppressed, unwind risk rising.**
 
-• **GBP short / reduce longs.** Real out-yield +1.1%, but carry crowded at 93rd percentile on stretched valuation (+1.5 tension). Fragile base—vol spike unwinds fast. Pillars near neutral; yield-FX decoupled here.
+- **GBP & AUD at carry-unwind extremes.** Both sit in the 90th+ percentile for crowding, stretched valuations (+1.5 to +2.0), and deteriorating fundamental breadth (single-pillar strength). Quiet vol is the only prop; a spike triggers de-gross. AUD adds policy trap (stagflation drag overtaking hawkish tailwind).
 
-• **AUD risk-off candidate.** Stretched (+1.4), carry crowded (90th pctile), growth deteriorating (−0.48). Policy hawkish tailwind fading into stagflation drag; yield-FX decoupled (−0.17 corr). Valuation doing all the work.
+- **CAD & NZD cheap-and-improving mean-reversion plays.** Both trade below their own norms (valuation -1.2, -1.0) on narrowly positive fundamentals; external pillars are broad-based (NZD +1.6 on growth and trade, CAD +1.4 on external alone). Real-yield stress is priced in; rebound potential on vol normalization.
 
-• **JPY / CAD long candidates.** Both cheap (−0.6, −1.2 valuation) with improving fundamentals (+0.26, +0.34). JPY mean-reversion play in risk-premium regime (yield stress, weak corr). CAD narrower (valuation only), but structural USD softness favors longs into dollar overstretch.
+- **CHF improving but compressed.** Pillar breadth is genuine (growth, inflation, external all positive; +0.6 to +1.1) but stretched valuation and yield stress (real 10Y z +1.1) leave room only for tactical extension. Policy feasibility high (+1.3) if stress persists.
 
-• **GBP/AUD carry unwind the standout short.** Both fat real yields on fragile valuation; carry crowded top 10; vol compression invites reversal.
-
-No prior snapshot provided; directional posture firms on crowding extremes.
+**Standout carry: GBP/AUD short.** Both are vol-dependent longs; AUD's policy trap adds downside skew.
