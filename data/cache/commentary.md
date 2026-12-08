@@ -1,8 +1,10 @@
-**Regime: Risk-premium playbook; carry unwind fragile to vol spike.**
+**Regime: Risk-premium dominance; yield support fractured by carry crowding and valuation excess.**
 
-**Inflection points:**
+**Inflection risks:**
+- **GBP & AUD short:** Both sit at carry extremes (93rd & 91st pctile) on stretched valuations (+1.6, +2.0) with weakening yield-FX correlation (risk-premium mode). GBP's real-yield reward (+1.0%) is narrow—valuation doing all the work. AUD's policy trap (hawkish fade into soft growth) dulls the inflation tailwind. Vol spike unwinds both.
+- **CAD & NZD long:** Cheap valuations (-2.2, -1.1) with improving fundamentals (+0.3, +0.6) signal mean-reversion entry. Yield stress muted; external pillars (CAD +1.4, NZD +1.7) provide broad support. CAD's decoupled yield regime insulates from USD carry crowding.
 
-- **GBP & AUD short:** Both sit on fat, crowded carry (93rd & 91st percentile) atop stretched valuation (+1.6, +2.0). GBP's real-yield reward evaporates under stress (mult –0.79); AUD faces stagflation drag as policy tightening headroom vanishes. Vol spike triggers unwind.
-- **CAD & NZD long:** Cheap (valuation –2.2, –1.0) with improving fundamentals (+0.3, +0.6). CAD's external pillar weak but valuation anchor outweighs; NZD's real-yield regime punished (mult –0.43) but mean-reversion signal intact.
+**Carry standout:**
+- **GBP/USD:** Maximum tension—highest yield premium (1.0% real) colliding with valuation saturation and 93rd percentile positioning. First to break if vol normalizes.
 
-**Carry standout:** GBP/USD — real yield edge (+1.0% vs peers) but positioned for the sharpest unwind; 93rd percentile crowding on quiet vol is tail risk.
+*Prior snapshot unavailable for delta.*
