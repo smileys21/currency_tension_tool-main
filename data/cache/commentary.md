@@ -1,7 +1,7 @@
-**Regime: Strong dollar on valuation stretch; carry crowding in AUD/GBP signals fragility.**
+**Regime: Strong dollar on valuation stretch; carry crowding in AUD/GBP colliding with stress-regime yield dynamics.**
 
-- **GBP short**: Stretched valuation (+1.6) + fat real carry (93rd percentile crowding) on fragile, one-legged base. FX–yield decoupling means real-rate support is muted; vol spike unwinds this.
-- **CAD long / AUD short spread**: CAD cheap (valuation -2.2) with improving fundamentals (+0.3); AUD stretched (+2.0 val) with fading hawkish tailwind and policy trap (growth soft, tightness maxed). Both in yield stress regimes, but CAD's mean-reversion setup is cleaner.
-- **NZD recovery play**: Cheap (valuation -1.1), improving fundamentals (+0.6), less crowded carry (75th pctile). Yield stress regime limits upside, but risk/reward skews long vs AUD.
+- **AUD short** — Valuation doing all the work (+2.0 pillar); growth negative, policy tightening exhausted, real yields punishing despite nominally high levels. Carry crowded (89th %ile) on fragile base. Risk unwind if vol spikes.
+- **CAD long** — Cheap (-2.2 valuation) with improving fundamentals (+0.32 fund). Mean-reversion setup cleaner than peers; external pillar solid (+1.4). Stretch is negative, room to re-rate.
+- **GBP carry unwind risk** — Highest real yield (avg +1.1%) but valuation gorged (+1.6 pillar), 93rd percentile carry crowding. Tight positioning into quiet vol; vulnerable to vol spike. FX–yield decoupling means nominal support is illusory.
 
-**Carry standout:** GBP/JPY — real carry near 1.1%, but GBP sits on unwind risk and JPY yield-stress regime is deepening (real 10Y at z +1.0); unwind asymmetry.
+**NZD/USD carry** — Nominally high yielding but both sit in stress regimes (real yields punishing despite high z-scores). NZD cheaper fundamentally (+0.64 fund vs AUD –0.24), better external story. Less crowded than AUD (73rd vs 89th %ile).
