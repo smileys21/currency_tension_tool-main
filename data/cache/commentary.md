@@ -1,11 +1,11 @@
-**Regime: Risk-premium dominance; yield-FX decoupling intact; carry crowding at inflection.**
+**Regime: Risk-premium dominance; yield-to-FX decoupling; carry crowded at the long end (GBP, AUD).**
 
-**Inflection points:**
-- **GBP short**: Valuation (+1.59) carrying the entire signal; carry percentile at 93 on decomposing real yield (decoupled regime). Real 10Y reward near zero (mult 0.06). Fragile base for a 140+ pips of stretch.
-- **AUD short**: Mirror GBP setup—valuation (+1.96) doing all work; carry at 87th percentile; policy trap (feasibility -1.3) dimming hawkish tailwind. Growth pillar collapsing (-0.49). Yield correlation inverted (-0.17). Risk-off unwind vector.
-- **CAD long**: Valuation (-2.16) the sole anchor; fundamentals turning (+0.32); real 10Y yield decoupled but feasibility improving. Cheap on a narrowing base, but mean-reversion candidate if growth data stabilize.
+**Inflection plays:**
+- **GBP short**: Valuation does all the work (+1.6 pillar); real yield stress (-0.77 mult) punishes carry despite fat nominal yield. 93rd percentile crowding—fragile to vol spike. Narrow, one-legged long.
+- **CAD long**: Valuation deep below norm (-2.2), fundamentals turning (+0.3 growth, +1.4 external). Cheap-and-improving mean reversion. Pillars near-neutral elsewhere; hedged against broad-based weakness.
+- **AUD short**: Mirror GBP setup—valuation (+2.0) carrying weak growth (-0.49) and softening policy feasibility (-1.3). Real yields stress-regime (-0.34 mult), 87th crowding. Policy tailwind fading.
 
-**Standout carry unwind risk:**
-- **GBP/AUD**: Both at carry-crowding extremes (93, 87th pctile) on single-pillar valuation props. Vol compression into risk event is the tail.
+**Carry standout:**
+- **GBP/NZD**: GBP paid 100bps+ in real terms but on stretched valuation and extreme crowding; NZD cheap and improving on 1.65 external. Unwind asymmetry favours short GBP into NZD.
 
-**Since prior:** CHF structural unchanged (fund flat); real-yield stress (mult -0.33) persists, keeping it punished despite improving fundamentals.
+**Last move:** No prior snapshot given.
