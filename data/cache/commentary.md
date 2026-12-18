@@ -1,11 +1,9 @@
-**Regime: USD stretched on fiscal bid; AUD/GBP carry crowded into vol lows; CAD/NZD cheap and mean-reverting.**
+**Regime: Risk-premium dominance; yield-carry decoupled from FX in a narrow, fragile setup.**
 
-**At the extremes:**
+- **GBP & AUD at carry-unwind risk.** Both sit on stretched valuations (+1.7, +1.4) with real yields high but FX weakening into them—classic crowded-carry setups (93rd and 85th percentile carry-to-vol). One vol spike unwinds both; GBP's growth pillar (+1.03) is a narrow prop, AUD faces policy trap (soft growth, tight already, hawkish tailwind fading).
 
-- **GBP long**: Real yield decoupled from moves (mult +0.21), valuation driving the signal (+1.7 pillar). Carry at 93rd percentile crowding—fragile on quiet vol. If risk premium reprices, unwind is sharp.
-- **AUD short**: Growth and external pillars deteriorating; valuation stretched (+1.4); carry at 87th percentile. Policy-tightening tailwind has faded—stagflation risk rising. Real yields moving inversely to FX (corr -0.17), signaling risk-off sensitivity. Stretch tightened 38bp since last note.
-- **CAD long**: Valuation deep (-2.23) while fundamentals improve (+0.32). Classic mean-reversion setup. Feasibility neutral; yields decoupled but no stress overlay. Cheap and uncrowded (ctv 59th).
+- **CAD & NZD cheap-and-improving shorts.** Both well below valuation norms (–2.2, –1.2) with fundamentals turning (CAD +0.32, NZD +0.65). Mean reversion candidate; CAD external pillar weak (–0.74 USD) but that's noise if the BoC holds and risk appetite returns.
 
-**Carry standout:** GBP/AUD spreads real yield (+1.1% vs +0.7%), but both sit on carry crowding (GBP 93rd, AUD 87th) with fragile vol floors. High unwind risk if macro volatility spikes.
+- **Carry standout: GBP/JPY.** GBP yields +110bps real over JPY; JPY real-yield support is negated (mult –0.75, risk-premium regime). Long here on quiet vol, unwind hard on a spike.
 
-**Since prior:** AUD stretch compressed 38bp; EUR stretch compressed 35bp—both consistent with USD persistence. No fundamental shift, only valuation relief.
+**No prior snapshot provided for delta.**
