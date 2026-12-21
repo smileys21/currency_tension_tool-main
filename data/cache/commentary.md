@@ -1,9 +1,9 @@
-**Regime: Risk-premium dominance; yield-carry decoupled from FX in a narrow, fragile setup.**
+**Regime: Risk-premium dominates yield-reward — carry crowding and valuation stretch the most dangerous signal.**
 
-- **GBP & AUD at carry-unwind risk.** Both sit on stretched valuations (+1.7, +1.4) with real yields high but FX weakening into them—classic crowded-carry setups (93rd and 85th percentile carry-to-vol). One vol spike unwinds both; GBP's growth pillar (+1.03) is a narrow prop, AUD faces policy trap (soft growth, tight already, hawkish tailwind fading).
+• **GBP short / AUD short — twin carry unwinds.** Both sit in the 85–93rd percentile of carry crowding on stretched valuations (+1.7, +1.4); the real-yield decoupling means quiet vol is masking fragility. GBP's broad pillar support is narrow (valuation doing all the work); AUD's growth and inflation tailwinds are fading into a policy trap. Vol spike triggers flows.
 
-- **CAD & NZD cheap-and-improving shorts.** Both well below valuation norms (–2.2, –1.2) with fundamentals turning (CAD +0.32, NZD +0.65). Mean reversion candidate; CAD external pillar weak (–0.74 USD) but that's noise if the BoC holds and risk appetite returns.
+• **CAD/NZD long — mean reversion on cheap valuation.** CAD valuation -2.23, NZD -1.18; both pairs improving fundamentally (+0.30, +0.66) while stretched peers compress. Narrow setup but clean directional asymmetry vs. carry crowding elsewhere.
 
-- **Carry standout: GBP/JPY.** GBP yields +110bps real over JPY; JPY real-yield support is negated (mult –0.75, risk-premium regime). Long here on quiet vol, unwind hard on a spike.
+• **JPY catch-and-carry crumbles.** Real 10Y at z+0.9 but correlation to FX is inverted (-0.48); yields reward USD, not JPY. Stress overlay (-0.74 real-yield mult) dominates. Risk-off unwind accelerates yen.
 
-**No prior snapshot provided for delta.**
+• **Standout carry: GBP/JPY short.** Crowded GBP short-funded by weak JPY long in a stress regime — both vol and fundamental unwind in the same direction.

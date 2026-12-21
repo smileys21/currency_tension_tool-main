@@ -5,7 +5,7 @@
     "FX and yields are decoupled \u2014 the real-yield reward/stress read is ambiguous this window; treat Pillar D lightly."
   ],
   "JPY": [
-    "Yield stress: real 10Y is high (z +0.8) but the currency weakens as yields rise (-0.48 corr) \u2014 risk-premium regime, not reward; real-yield support downweighted (mult -0.75). Note: cross vs USD partly confounds this in a strong-dollar tape."
+    "Yield stress: real 10Y is high (z +0.9) but the currency weakens as yields rise (-0.48 corr) \u2014 risk-premium regime, not reward; real-yield support downweighted (mult -0.74). Note: cross vs USD partly confounds this in a strong-dollar tape."
   ],
   "GBP": [
     "Fat carry on a fragile base: out-yields the field in real terms (avg +1.1%) but sits on a stretched valuation \u2014 the classic carry-unwind setup.",
